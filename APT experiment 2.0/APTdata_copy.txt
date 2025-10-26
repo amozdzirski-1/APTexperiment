@@ -1,0 +1,6 @@
+height reached (cm), mass of blu tack (g), total mass of APT (g), uncert in mass (g), uncert in height (cm)
+0.0718, 52.2, 0.24
+0.0524, 32.0, 0.24
+0.0425, 24.0, 0.24
+0.0347, 21.6, 0.24
+0.0285, 18.0, 0.24
